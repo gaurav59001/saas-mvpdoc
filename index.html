@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SaaS MVP - Login/Signup</title>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.3/dist/tailwind.min.css" rel="stylesheet">
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/auth.js" defer></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center h-screen">
+  <div class="bg-white p-8 rounded shadow-md w-96">
+    <h2 class="text-2xl font-bold mb-4">Login / Signup</h2>
+    
+    <input type="email" id="email" placeholder="Email" class="border p-2 w-full mb-2">
+    <input type="password" id="password" placeholder="Password" class="border p-2 w-full mb-4">
+    
+    <button id="signupBtn" class="bg-blue-500 text-white py-2 px-4 rounded w-full mb-2">Signup</button>
+    <button id="loginBtn" class="bg-green-500 text-white py-2 px-4 rounded w-full">Login</button>
+    
+    <p id="message" class="mt-4 text-red-500"></p>
+  </div>
+</body>
+</html>
